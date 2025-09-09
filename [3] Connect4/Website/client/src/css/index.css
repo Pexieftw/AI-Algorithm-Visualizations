@@ -1,0 +1,30 @@
+
+
+
+:root {
+  --background: #111111;
+  --text: #eeeeee;
+
+  --board: #1C62F1;
+  --red: #CF1A31;
+  --yellow: #FCC500;
+
+  --darkRed: #941222;
+  --darkYellow: #AE8700;
+  --darkBoard: #185486;
+
+  --boardHover: #4D83F4;
+  --backgroundHover: #333333;
+
+  --background-low-opacity: #111111EE;
+}
+
+
+html {
+  background-color: var(--background);
+  color: var(--text);
+}
+
+* {
+  font-family: 'Inter', sans-serif; 
+}
